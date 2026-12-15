@@ -175,7 +175,7 @@ public class InvseePlusPlus extends JavaPlugin implements com.janboerman.invsee.
         // Pass FileConfiguration config parameter?
 
         PluginManager pluginManager = getServer().getPluginManager();
-        pluginManager.registerEvents(new SpectatorInventoryEditListener(), this);
+        pluginManager.registerEvents(new SpectatorInventoryEditListener(scheduler), this);
 
         if (offlinePlayerSupport() && tabCompleteOfflinePlayers()) {
             if (asyncTabcompleteEvent) {
